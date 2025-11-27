@@ -39,8 +39,10 @@ env/
 
 # Output files
 *.csv
-*.json
 output/
+
+# Custom fund list (user-specific)
+custom_funds.json
 
 # Logs
 *.log
@@ -49,3 +51,7 @@ output/
 .pytest_cache/
 .coverage
 htmlcov/
+
+# Flask
+instance/
+.webassets-cache
